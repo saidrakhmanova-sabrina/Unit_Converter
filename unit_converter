@@ -1,0 +1,164 @@
+
+#include <iostream>
+#include <math.h>
+
+using namespace std;
+
+int main() {
+    cout<<"Welcome to our digital converter!"<<"\n";
+    cout<<"Choose entity (1-3):"<<"\n"<<"Mass = 1"<<"\n"<<"Length = 2"<<"\n"<<"Time = 3"<<"\n";
+    int entity_choice;
+    cin>>entity_choice;
+    
+    switch (entity_choice) {
+        case 1:
+          int mass_choice;
+        cout<< "Choose conversion type for Mass:" << "\n" 
+                 << "1. Gram to Kilogram" << "\n" 
+                 << "2. Kilogram to Gram" << "\n" 
+                 << "3. Kilogram to Tonne" << "\n" 
+                 << "4. Tonne to Kilogram" << "\n" 
+                 << "5. Gram to Tonne" << "\n" 
+                 << "6. Tonne to Gram" << "\n";
+        cin>>mass_choice;
+        double value,result;
+        cout<<"Enter a value to convert";
+        cin>>value;
+                 
+    
+    switch (mass_choice) {
+        case 1:
+        result = value/1000;
+        cout<<value<<"Grams"<<"="<<result<<"Kilograms"<<"\n";
+        break;
+        case 2:
+        result = value *1000;
+        cout<<value<<"Kilograms"<<"="<<result<<"grams"<<"\n";
+        break;
+         case 3:
+        result = value /1000;
+        cout<<value<<"Kilograms"<<"="<<result<<"Tonnes"<<"\n";
+        break;
+         case 4:
+        result = value *1000;
+        cout<<value<<"Tonnes"<<"="<<result<<"Kilograms"<<"\n";
+        break;
+         case 5:
+        result = value /1000000;
+        cout<<value<<"Grams"<<"="<<result<<"Tonnes"<<"\n";
+        break;
+         case 6:
+        result = value *1000000;
+        cout<<value<<"Tonnes"<<"="<<result<<"grams"<<"\n";
+        break;
+        
+    
+    }
+            break;
+        }
+       
+       
+       
+          switch (entity_choice) {
+        case 2:
+          int length_choice;
+        cout<< "Choose conversion type for Length:" << "\n" 
+                 << "1. Centimeter to Meter" << "\n" 
+                 << "2. Meter to Centimeter" << "\n" 
+                 << "3. Meter to Kilometer" << "\n" 
+                 << "4. Kilometer to Meter" << "\n" 
+                 << "5. Centimeter to Kilometer" << "\n" 
+                 << "6. Kilometer to Centimeter" << "\n";
+        cin>>length_choice;
+        double value,result;
+        cout<<"Enter a value to convert";
+        cin>>value;
+                 
+    
+    switch (length_choice) {
+        case 1:
+        result = value/100;
+        cout<<value<<"Centimeter"<<"="<<result<<"Meter"<<"\n";
+        break;
+        case 2:
+        result = value *100;
+        cout<<value<<"Meter"<<"="<<result<<"Centimeter"<<"\n";
+        break;
+         case 3:
+        result = value /1000;
+        cout<<value<<"Meter"<<"="<<result<<"Kilometer"<<"\n";
+        break;
+         case 4:
+        result = value *1000;
+        cout<<value<<"Kilometer"<<"="<<result<<"Meter"<<"\n";
+        break;
+         case 5:
+        result = value /100000;
+        cout<<value<<"Centimeter"<<"="<<result<<"Kilometer"<<"\n";
+        break;
+         case 6:
+        result = value *100000;
+        cout<<value<<"Kilometer"<<"="<<result<<"Centimeter"<<"\n";
+        break;
+        
+    
+    }
+            break;
+        }
+       
+       
+       
+        
+          switch (entity_choice) {
+        case 3:
+          int time_choice;
+        cout<< "Choose conversion type for Time:" << "\n" 
+                 << "1. Seconds to Minutes" << "\n" 
+                 << "2. Minutes to Seconds" << "\n" 
+                 << "3. Minutes to Hours" << "\n" 
+                 << "4. Hours to Minutes" << "\n" 
+                 << "5. Seconds to Hours" << "\n" 
+                 << "6. Hours to Seconds" << "\n";
+        cin>>time_choice;
+        double value,result;
+        cout<<"Enter a value to convert";
+        cin>>value;
+                 
+    
+    switch (time_choice) {
+        case 1:
+        result = value/60;
+        cout<<value<<"Seconds"<<"="<<result<<"Minutes"<<"\n";
+        break;
+        case 2:
+        result = value *60;
+        cout<<value<<"Minutes"<<"="<<result<<"Seconds"<<"\n";
+        break;
+         case 3:
+        result = value /60;
+
+
+cout<<value<<"Minutes"<<"="<<result<<"Hours"<<"\n";
+        break; 
+         case 4:
+        result = value *60;
+        cout<<value<<"Hours"<<"="<<result<<"Minutes"<<"\n";
+        break;
+         case 5:
+        result = value /3600;
+        cout<<value<<"Seconds"<<"="<<result<<"Hours"<<"\n";
+        break;
+         case 6:
+        result = value *3600;
+        cout<<value<<"Hours"<<"="<<result<<"Seconds"<<"\n";
+        break;
+        
+    
+    }
+            break;
+        }
+       
+       
+    return 0;
+
+}
